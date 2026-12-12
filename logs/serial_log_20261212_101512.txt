@@ -1,0 +1,98 @@
+﻿[10:15:12.709] opened EP0
+[10:15:12.722] device_identify failed: -2
+[10:15:13.249] opened EP0
+[10:15:13.249] device_identify failed: -2
+[10:15:13.827] opened EP0
+[10:15:13.835] device_identify failed: -2
+[10:15:14.395] opened EP0
+[10:15:14.407] device_identify failed: -2
+[10:15:14.972] opened EP0
+[10:15:15.651] device_identify failed: -2
+[10:15:15.669] opened EP0
+[10:15:15.673] device_identify failed: -2
+[10:15:16.112] opened EP0
+[10:15:16.128] device_identify failed: -2
+[10:15:16.689] opened EP0
+[10:15:16.689] device_identify failed: -2
+[10:15:17.264] opened EP0
+[10:15:17.275] device_identify failed: -2
+[10:15:17.837] opened EP0
+[10:15:17.905] device_identify failed: -2
+[10:15:18.404] opened EP0
+[10:15:18.404] device_identify failed: -2
+[10:15:18.976] opened EP0
+[10:15:18.994] device_identify failed: -2
+[10:15:19.553] opened EP0
+[10:15:19.570] device_identify failed: -2
+[10:15:20.122] opened EP0
+[10:15:20.122] device_identify failed: -2
+[10:15:20.702] opened EP0
+[10:15:20.705] device_identify failed: -2
+[10:15:21.275] opened EP0
+[10:15:21.279] device_identify failed: -2
+[10:15:21.849] opened EP0
+[10:15:21.852] device_identify failed: -2
+[10:15:22.422] opened EP0
+[10:15:22.482] device_identify failed: -2
+[10:15:22.994] opened EP0
+[10:15:22.998] device_identify failed: -2
+[10:15:23.568] opened EP0
+[10:15:23.571] device_identify failed: -2
+[10:15:24.140] opened EP0
+[10:15:24.145] device_identify failed: -2
+[10:15:24.714] opened EP0
+[10:15:24.718] device_identify failed: -2
+[10:15:25.286] opened EP0
+[10:15:25.292] device_identify failed: -2
+[10:15:25.853] opened EP0
+[10:15:25.853] device_identify failed: -2
+[10:15:26.420] opened EP0
+[10:15:26.435] device_identify failed: -2
+[10:15:27.006] opened EP0
+[10:15:27.010] device_identify failed: -2
+[10:15:27.578] opened EP0
+[10:15:27.581] device_identify failed: -2
+[10:15:28.152] opened EP0
+[10:15:28.156] device_identify failed: -2
+[10:15:28.724] opened EP0
+[10:15:28.727] device_identify failed: -2
+[10:15:29.298] opened EP0
+[10:15:29.302] device_identify failed: -2
+[10:15:29.870] opened EP0
+[10:15:29.873] device_identify failed: -2
+[10:15:30.443] opened EP0
+[10:15:30.448] device_identify failed: -2
+[10:15:31.017] opened EP0
+[10:15:31.021] device_identify failed: -2
+[10:15:31.585] opened EP0
+[10:15:31.585] device_identify failed: -2
+[10:15:32.163] opened EP0
+[10:15:32.171] device_identify failed: -2
+[10:15:32.735] opened EP0
+[10:15:32.735] device_identify failed: -2
+[10:15:33.308] opened EP0
+[10:15:33.311] device_identify failed: -2
+[10:15:33.882] opened EP0
+[10:15:33.885] device_identify failed: -2
+[10:15:34.454] opened EP0
+[10:15:34.462] device_identify failed: -2
+[10:15:35.028] opened EP0
+[10:15:35.033] device_identify failed: -2
+[10:15:35.600] opened EP0
+[10:15:35.604] device_identify failed: -2
+[10:15:36.175] opened EP0
+[10:15:36.182] device_identify failed: -2
+[10:15:36.749] opened EP0
+[10:15:36.753] device_identify failed: -2
+[10:15:37.314] opened EP0
+[10:15:37.328] device_identify failed: -2
+[10:15:37.892] opened EP0
+[10:15:37.896] device_identify failed: -2
+[10:15:38.466] opened EP0
+[10:15:38.469] device_identify failed: -2
+[10:15:39.038] opened EP0
+[10:15:39.044] device_identify failed: -2
+[10:15:39.612] opened EP0
+[10:15:39.615] device_identify failed: -2
+[10:15:40.184] opened EP0
+[10:15:40.189] device_identify failed: -2

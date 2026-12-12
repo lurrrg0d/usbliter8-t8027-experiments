@@ -1,0 +1,40 @@
+﻿[10:06:30.848] opened EP0
+[10:06:30.857] device_identify failed: -2
+[10:06:31.347] opened EP0
+[10:06:31.347] device_identify failed: -2
+[10:06:31.920] opened EP0
+[10:06:31.943] device_identify failed: -2
+[10:06:32.493] opened EP0
+[10:06:32.496] device_identify failed: -2
+[10:06:33.065] opened EP0
+[10:06:33.071] device_identify failed: -2
+[10:06:33.638] opened EP0
+[10:06:33.641] device_identify failed: -2
+[10:06:34.211] opened EP0
+[10:06:34.214] device_identify failed: -2
+[10:06:34.787] opened EP0
+[10:06:34.805] device_identify failed: -2
+[10:06:35.354] opened EP0
+[10:06:35.360] device_identify failed: -2
+[10:06:35.931] opened EP0
+[10:06:35.933] device_identify failed: -2
+[10:06:36.495] opened EP0
+[10:06:36.509] device_identify failed: -2
+[10:06:37.069] opened EP0
+[10:06:37.081] device_identify failed: -2
+[10:06:37.645] opened EP0
+[10:06:37.660] device_identify failed: -2
+[10:06:38.224] opened EP0
+[10:06:38.232] device_identify failed: -2
+[10:06:38.796] opened EP0
+[10:06:38.804] device_identify failed: -2
+[10:06:39.366] opened EP0
+[10:06:39.372] device_identify failed: -2
+[10:06:39.933] opened EP0
+[10:06:39.951] device_identify failed: -2
+[10:06:40.504] opened EP0
+[10:06:40.532] got Apple DFU device:
+[10:06:40.544] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[10:06:40.555] reset_dma_buf(): done, handshake: 30
+[10:06:40.728] TIMEOUT
+[10:06:40.737] fatal failure, spinning forever

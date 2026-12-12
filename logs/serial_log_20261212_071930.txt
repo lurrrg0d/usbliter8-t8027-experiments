@@ -1,0 +1,97 @@
+﻿[07:19:31.165] opened EP0
+[07:19:31.697] opened EP0
+[07:19:32.268] opened EP0
+[07:19:32.833] opened EP0
+[07:19:33.418] opened EP0
+[07:19:33.977] opened EP0
+[07:19:34.560] opened EP0
+[07:19:35.130] opened EP0
+[07:19:35.706] opened EP0
+[07:19:36.267] opened EP0
+[07:19:36.855] opened EP0
+[07:19:37.427] opened EP0
+[07:19:37.999] opened EP0
+[07:19:38.571] opened EP0
+[07:19:39.147] opened EP0
+[07:19:39.714] opened EP0
+[07:19:40.290] opened EP0
+[07:19:40.298] got Apple DFU device:
+[07:19:40.298] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[07:19:40.364] start
+[07:19:40.364] crazy_transfer(): target=129 ACKs, delay=536929942us
+[07:19:40.373] crazy_transfer(): done: ACK=129 TIMEOUT=1 other=1 (in 131 attempts)
+[07:19:40.377] crazy_transfer(): target=280 ACKs, delay=536929942us
+[07:19:40.381] crazy_transfer(): done: ACK=280 TIMEOUT=0 other=0 (in 280 attempts)
+[07:19:40.390] reset_dma_buf(): done, handshake: 0
+[07:19:40.871] push_base(): target=7671 ACKs, delay=2us
+[07:19:40.871] push_base():   [att=   128 ack=   127/7671] ACK=127 TIMEOUT=1 other=0
+[07:19:40.871] push_base():   [att=   256 ack=   255/7671] ACK=255 TIMEOUT=1 other=0
+[07:19:40.885] push_base():   [att=   384 ack=   383/7671] ACK=383 TIMEOUT=1 other=0
+[07:19:40.885] push_base():   [att=   512 ack=   511/7671] ACK=511 TIMEOUT=1 other=0
+[07:19:40.885] push_base():   [att=   640 ack=   639/7671] ACK=639 TIMEOUT=1 other=0
+[07:19:40.896] push_base():   [att=   768 ack=   767/7671] ACK=767 TIMEOUT=1 other=0
+[07:19:40.897] push_base():   [att=   896 ack=   895/7671] ACK=895 TIMEOUT=1 other=0
+[07:19:40.901] push_base():   [att=  1024 ack=  1023/7671] ACK=1023 TIMEOUT=1 other=0
+[07:19:40.901] push_base():   [att=  1152 ack=  1151/7671] ACK=1151 TIMEOUT=1 other=0
+[07:19:40.901] push_base():   [att=  1280 ack=  1279/7671] ACK=1279 TIMEOUT=1 other=0
+[07:19:40.914] push_base():   [att=  1408 ack=  1407/7671] ACK=1407 TIMEOUT=1 other=0
+[07:19:40.916] push_base():   [att=  1536 ack=  1535/7671] ACK=1535 TIMEOUT=1 other=0
+[07:19:40.917] push_base():   [att=  1664 ack=  1663/7671] ACK=1663 TIMEOUT=1 other=0
+[07:19:40.925] push_base():   [att=  1792 ack=  1791/7671] ACK=1791 TIMEOUT=1 other=0
+[07:19:40.926] push_base():   [att=  1920 ack=  1919/7671] ACK=1919 TIMEOUT=1 other=0
+[07:19:40.931] push_base():   [att=  2048 ack=  2047/7671] ACK=2047 TIMEOUT=1 other=0
+[07:19:40.933] push_base():   [att=  2176 ack=  2175/7671] ACK=2175 TIMEOUT=1 other=0
+[07:19:40.933] push_base():   [att=  2304 ack=  2303/7671] ACK=2303 TIMEOUT=1 other=0
+[07:19:40.944] push_base():   [att=  2432 ack=  2431/7671] ACK=2431 TIMEOUT=1 other=0
+[07:19:40.944] push_base():   [att=  2560 ack=  2559/7671] ACK=2559 TIMEOUT=1 other=0
+[07:19:40.948] push_base():   [att=  2688 ack=  2687/7671] ACK=2687 TIMEOUT=1 other=0
+[07:19:40.957] push_base():   [att=  2816 ack=  2815/7671] ACK=2815 TIMEOUT=1 other=0
+[07:19:40.957] push_base():   [att=  2944 ack=  2943/7671] ACK=2943 TIMEOUT=1 other=0
+[07:19:40.963] push_base():   [att=  3072 ack=  3071/7671] ACK=3071 TIMEOUT=1 other=0
+[07:19:40.964] push_base():   [att=  3200 ack=  3199/7671] ACK=3199 TIMEOUT=1 other=0
+[07:19:40.964] push_base():   [att=  3328 ack=  3327/7671] ACK=3327 TIMEOUT=1 other=0
+[07:19:40.964] push_base():   [att=  3456 ack=  3455/7671] ACK=3455 TIMEOUT=1 other=0
+[07:19:40.964] push_base():   [att=  3584 ack=  3583/7671] ACK=3583 TIMEOUT=1 other=0
+[07:19:40.979] push_base():   [att=  3712 ack=  3711/7671] ACK=3711 TIMEOUT=1 other=0
+[07:19:40.979] push_base():   [att=  3840 ack=  3839/7671] ACK=3839 TIMEOUT=1 other=0
+[07:19:40.986] push_base():   [att=  3968 ack=  3967/7671] ACK=3967 TIMEOUT=1 other=0
+[07:19:40.990] push_base():   [att=  4096 ack=  4095/7671] ACK=4095 TIMEOUT=1 other=0
+[07:19:40.990] push_base():   [att=  4224 ack=  4223/7671] ACK=4223 TIMEOUT=1 other=0
+[07:19:40.997] push_base():   [att=  4352 ack=  4351/7671] ACK=4351 TIMEOUT=1 other=0
+[07:19:41.002] push_base():   [att=  4480 ack=  4479/7671] ACK=4479 TIMEOUT=1 other=0
+[07:19:41.004] push_base():   [att=  4608 ack=  4607/7671] ACK=4607 TIMEOUT=1 other=0
+[07:19:41.008] push_base():   [att=  4736 ack=  4735/7671] ACK=4735 TIMEOUT=1 other=0
+[07:19:41.013] push_base():   [att=  4864 ack=  4863/7671] ACK=4863 TIMEOUT=1 other=0
+[07:19:41.016] push_base():   [att=  4992 ack=  4991/7671] ACK=4991 TIMEOUT=1 other=0
+[07:19:41.018] push_base():   [att=  5120 ack=  5119/7671] ACK=5119 TIMEOUT=1 other=0
+[07:19:41.018] push_base():   [att=  5248 ack=  5247/7671] ACK=5247 TIMEOUT=1 other=0
+[07:19:41.018] push_base():   [att=  5376 ack=  5375/7671] ACK=5375 TIMEOUT=1 other=0
+[07:19:41.031] push_base():   [att=  5504 ack=  5503/7671] ACK=5503 TIMEOUT=1 other=0
+[07:19:41.033] push_base():   [att=  5632 ack=  5631/7671] ACK=5631 TIMEOUT=1 other=0
+[07:19:41.033] push_base():   [att=  5760 ack=  5759/7671] ACK=5759 TIMEOUT=1 other=0
+[07:19:41.038] push_base():   [att=  5888 ack=  5887/7671] ACK=5887 TIMEOUT=1 other=0
+[07:19:41.043] push_base():   [att=  6016 ack=  6015/7671] ACK=6015 TIMEOUT=1 other=0
+[07:19:41.045] push_base():   [att=  6144 ack=  6143/7671] ACK=6143 TIMEOUT=1 other=0
+[07:19:41.048] push_base():   [att=  6272 ack=  6271/7671] ACK=6271 TIMEOUT=1 other=0
+[07:19:41.048] push_base():   [att=  6400 ack=  6399/7671] ACK=6399 TIMEOUT=1 other=0
+[07:19:41.055] push_base():   [att=  6528 ack=  6527/7671] ACK=6527 TIMEOUT=1 other=0
+[07:19:41.059] push_base():   [att=  6656 ack=  6655/7671] ACK=6655 TIMEOUT=1 other=0
+[07:19:41.061] push_base():   [att=  6784 ack=  6783/7671] ACK=6783 TIMEOUT=1 other=0
+[07:19:41.064] push_base():   [att=  6912 ack=  6911/7671] ACK=6911 TIMEOUT=1 other=0
+[07:19:41.064] push_base():   [att=  7040 ack=  7039/7671] ACK=7039 TIMEOUT=1 other=0
+[07:19:41.064] push_base():   [att=  7168 ack=  7167/7671] ACK=7167 TIMEOUT=1 other=0
+[07:19:41.075] push_base():   [att=  7296 ack=  7295/7671] ACK=7295 TIMEOUT=1 other=0
+[07:19:41.079] push_base():   [att=  7424 ack=  7423/7671] ACK=7423 TIMEOUT=1 other=0
+[07:19:41.079] push_base():   [att=  7552 ack=  7551/7671] ACK=7551 TIMEOUT=1 other=0
+[07:19:41.079] push_base(): race - 127738 us
+[07:19:41.079] push_base(): done: ACK=7671 TIMEOUT=1 other=0 (in 7672 attempts)
+[07:19:41.093] crazy_transfer(): target=5 ACKs, delay=536929942us
+[07:19:41.097] crazy_transfer(): done: ACK=5 TIMEOUT=1 other=1 (in 7 attempts)
+[07:19:41.097] crazy_transfer(): target=6 ACKs, delay=536929942us
+[07:19:41.097] crazy_transfer(): done: ACK=6 TIMEOUT=0 other=0 (in 6 attempts)
+[07:19:41.108] fcall_crazy_transfer(): delay=2us
+[07:19:41.109] fcall_crazy_transfer(): done: ACK=7 TIMEOUT=0 other=0 (in 7 attempts)
+[07:19:41.550] opened EP0
+[07:19:41.661] cannot re-discover the device after the exploit!
+[07:19:41.664] exploit FAILED!
+[07:19:41.664] fatal failure, spinning forever

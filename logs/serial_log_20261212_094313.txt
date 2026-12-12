@@ -1,0 +1,29 @@
+﻿[09:43:13.418] opened EP0
+[09:43:13.920] opened EP0
+[09:43:14.492] opened EP0
+[09:43:15.065] opened EP0
+[09:43:15.639] opened EP0
+[09:43:16.211] opened EP0
+[09:43:16.785] opened EP0
+[09:43:17.359] opened EP0
+[09:43:17.930] opened EP0
+[09:43:18.504] opened EP0
+[09:43:19.077] opened EP0
+[09:43:19.650] opened EP0
+[09:43:20.224] opened EP0
+[09:43:20.796] opened EP0
+[09:43:21.369] opened EP0
+[09:43:21.941] opened EP0
+[09:43:22.515] opened EP0
+[09:43:23.089] opened EP0
+[09:43:23.660] opened EP0
+[09:43:24.233] opened EP0
+[09:43:24.807] opened EP0
+[09:43:25.380] opened EP0
+[09:43:25.953] opened EP0
+[09:43:25.969] got Apple DFU device:
+[09:43:25.971] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[09:43:26.029] reset_dma_buf(): done, handshake: 0
+[09:43:29.030] TIMEOUT
+[09:43:29.033] exploit FAILED!
+[09:43:29.035] fatal failure, spinning forever

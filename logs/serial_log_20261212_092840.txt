@@ -1,0 +1,31 @@
+﻿[09:28:40.760] opened EP0
+[09:28:41.304] opened EP0
+[09:28:41.879] opened EP0
+[09:28:42.452] opened EP0
+[09:28:43.035] opened EP0
+[09:28:43.598] opened EP0
+[09:28:44.173] opened EP0
+[09:28:44.743] opened EP0
+[09:28:45.317] opened EP0
+[09:28:45.335] got Apple DFU device:
+[09:28:45.342] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[09:28:45.395] start
+[09:28:45.402] crazy_transfer(): target=129 ACKs, delay=536963594us
+[09:28:45.406] crazy_transfer(): done: ACK=129 TIMEOUT=1 other=1 (in 131 attempts)
+[09:28:45.412] crazy_transfer(): target=188 ACKs, delay=536963594us
+[09:28:45.433] crazy_transfer(): done: ACK=188 TIMEOUT=1 other=1 (in 190 attempts)
+[09:28:45.438] reset_dma_buf(): done, handshake: 0
+[09:28:45.445] crazy_transfer(): target=736 ACKs, delay=536963594us
+[09:28:45.454] crazy_transfer(): done: ACK=736 TIMEOUT=1 other=1 (in 738 attempts)
+[09:28:45.460] push_base(): target=64 ACKs, delay=2us
+[09:28:45.463] push_base(): race - 1025 us
+[09:28:45.468] push_base(): done: ACK=64 TIMEOUT=0 other=0 (in 64 attempts)
+[09:28:45.468] crazy_transfer(): target=64 ACKs, delay=536963594us
+[09:28:45.476] crazy_transfer(): done: ACK=64 TIMEOUT=0 other=0 (in 64 attempts)
+[09:28:45.544] reset_dma_buf(): done, handshake: 0
+[09:28:46.032] fcall_crazy_transfer(): delay=2us
+[09:28:46.036] fcall_crazy_transfer(): done: ACK=7 TIMEOUT=0 other=0 (in 7 attempts)
+[09:28:46.588] opened EP0
+[09:28:46.686] cannot re-discover the device after the exploit!
+[09:28:46.686] exploit FAILED!
+[09:28:46.702] fatal failure, spinning forever

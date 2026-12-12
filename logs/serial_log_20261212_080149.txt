@@ -1,0 +1,48 @@
+﻿[08:01:49.633] opened EP0
+[08:01:50.151] opened EP0
+[08:01:50.718] opened EP0
+[08:01:51.297] opened EP0
+[08:01:51.873] opened EP0
+[08:01:52.446] opened EP0
+[08:01:53.012] opened EP0
+[08:01:53.588] opened EP0
+[08:01:54.159] opened EP0
+[08:01:54.731] opened EP0
+[08:01:55.307] opened EP0
+[08:01:55.882] opened EP0
+[08:01:56.449] opened EP0
+[08:01:57.027] opened EP0
+[08:01:57.593] opened EP0
+[08:01:58.166] opened EP0
+[08:01:58.744] opened EP0
+[08:01:59.319] opened EP0
+[08:01:59.891] opened EP0
+[08:01:59.902] got Apple DFU device:
+[08:01:59.902] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[08:01:59.968] start
+[08:01:59.968] crazy_transfer(): target=129 ACKs, delay=536960554us
+[08:01:59.987] crazy_transfer(): done: ACK=129 TIMEOUT=1 other=1 (in 131 attempts)
+[08:01:59.995] crazy_transfer(): target=188 ACKs, delay=536960554us
+[08:02:00.005] crazy_transfer(): done: ACK=188 TIMEOUT=0 other=0 (in 188 attempts)
+[08:02:00.011] reset_dma_buf(): done, handshake: 0
+[08:02:00.017] push_base(): target=771 ACKs, delay=2us
+[08:02:00.020] push_base():   [att=   128 ack=   127/771] ACK=127 TIMEOUT=0 other=1
+[08:02:00.020] push_base():   [att=   256 ack=   255/771] ACK=255 TIMEOUT=0 other=1
+[08:02:00.020] push_base():   [att=   384 ack=   383/771] ACK=383 TIMEOUT=0 other=1
+[08:02:00.029] push_base():   [att=   512 ack=   511/771] ACK=511 TIMEOUT=0 other=1
+[08:02:00.029] push_base():   [att=   640 ack=   639/771] ACK=639 TIMEOUT=0 other=1
+[08:02:00.040] push_base():   [att=   768 ack=   767/771] ACK=767 TIMEOUT=0 other=1
+[08:02:00.045] push_base(): race - 12900 us
+[08:02:00.045] push_base(): done: ACK=771 TIMEOUT=0 other=1 (in 772 attempts)
+[08:02:00.051] push_base(): target=27 ACKs, delay=2us
+[08:02:00.054] push_base(): race - 426 us
+[08:02:00.054] push_base(): done: ACK=27 TIMEOUT=0 other=0 (in 27 attempts)
+[08:02:00.054] crazy_transfer(): target=5 ACKs, delay=536960554us
+[08:02:00.054] crazy_transfer(): done: ACK=5 TIMEOUT=0 other=0 (in 5 attempts)
+[08:02:00.102] reset_dma_buf(): done, handshake: 0
+[08:02:00.589] fcall_crazy_transfer(): delay=2us
+[08:02:00.599] fcall_crazy_transfer(): done: ACK=7 TIMEOUT=0 other=0 (in 7 attempts)
+[08:02:01.146] opened EP0
+[08:02:01.249] cannot re-discover the device after the exploit!
+[08:02:01.257] exploit FAILED!
+[08:02:01.265] fatal failure, spinning forever

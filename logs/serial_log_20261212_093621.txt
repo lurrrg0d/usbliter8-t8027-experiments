@@ -1,0 +1,14 @@
+﻿[09:36:22.255] opened EP0
+[09:36:22.759] opened EP0
+[09:36:23.328] opened EP0
+[09:36:23.905] opened EP0
+[09:36:24.479] opened EP0
+[09:36:25.053] opened EP0
+[09:36:25.619] opened EP0
+[09:36:26.295] opened EP0
+[09:36:26.311] got Apple DFU device:
+[09:36:26.318] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[09:36:26.366] crazy_transfer(): target=51 ACKs, delay=536925218us
+[09:36:29.369] TIMEOUT
+[09:36:29.371] exploit FAILED!
+[09:36:29.371] fatal failure, spinning forever

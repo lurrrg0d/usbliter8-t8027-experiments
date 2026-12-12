@@ -1,0 +1,20 @@
+﻿[08:46:25.467] opened EP0
+[08:46:25.978] opened EP0
+[08:46:26.554] opened EP0
+[08:46:27.122] opened EP0
+[08:46:27.695] opened EP0
+[08:46:28.270] opened EP0
+[08:46:28.841] opened EP0
+[08:46:28.862] got Apple DFU device:
+[08:46:28.869] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[08:46:28.921] start
+[08:46:28.921] crazy_transfer(): target=129 ACKs, delay=536962570us
+[08:46:28.921] crazy_transfer(): done: ACK=129 TIMEOUT=34 other=16 (in 179 attempts)
+[08:46:28.933] crazy_transfer(): target=188 ACKs, delay=536962570us
+[08:46:28.937] crazy_transfer(): done: ACK=188 TIMEOUT=36 other=20 (in 244 attempts)
+[08:46:28.937] reset_dma_buf(): done, handshake: 0
+[08:46:28.937] crazy_transfer(): target=512 ACKs, delay=536962570us
+[08:46:28.963] too many timeouts, failing
+[08:46:28.964] T2b FAILED
+[08:46:28.966] exploit FAILED!
+[08:46:28.969] fatal failure, spinning forever

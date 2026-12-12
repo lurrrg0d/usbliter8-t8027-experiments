@@ -1,0 +1,33 @@
+﻿[07:55:53.508] ============ usbliter8 v1.0 ============
+[07:55:53.524] built for Waveshare RP2350 USB-A, PIO USB @ GP12/13 (D+/D-)
+[07:55:53.527] waiting for device...
+[07:55:53.530] connected, speed = FS
+[07:55:53.564] opened EP0
+[07:55:54.127] opened EP0
+[07:55:54.703] opened EP0
+[07:55:55.274] opened EP0
+[07:55:55.848] opened EP0
+[07:55:56.420] opened EP0
+[07:55:56.995] opened EP0
+[07:55:57.567] opened EP0
+[07:55:58.138] opened EP0
+[07:55:58.710] opened EP0
+[07:55:59.294] opened EP0
+[07:55:59.858] opened EP0
+[07:56:00.429] opened EP0
+[07:56:01.004] opened EP0
+[07:56:01.577] opened EP0
+[07:56:01.592] got Apple DFU device:
+[07:56:01.600] CPID:8027 CPRV:01 CPFM:03 SCEP:01 BDID:3A ECID:0002389214E2402E IBFL:3C SRTG:[iBoot-4172.0.0.100.14]
+[07:56:01.653] start
+[07:56:01.663] crazy_transfer(): target=129 ACKs, delay=536960522us
+[07:56:01.675] crazy_transfer(): done: ACK=129 TIMEOUT=1 other=1 (in 131 attempts)
+[07:56:01.675] crazy_transfer(): target=7936 ACKs, delay=536960522us
+[07:56:01.944] crazy_transfer(): done: ACK=7936 TIMEOUT=0 other=0 (in 7936 attempts)
+[07:56:02.037] reset_dma_buf(): done, handshake: 0
+[07:56:02.533] fcall_crazy_transfer(): delay=2us
+[07:56:02.537] fcall_crazy_transfer(): done: ACK=7 TIMEOUT=0 other=0 (in 7 attempts)
+[07:56:03.088] opened EP0
+[07:56:03.185] cannot re-discover the device after the exploit!
+[07:56:03.192] exploit FAILED!
+[07:56:03.192] fatal failure, spinning forever

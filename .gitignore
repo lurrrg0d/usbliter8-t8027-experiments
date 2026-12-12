@@ -1,0 +1,16 @@
+﻿build/
+*.elf
+*.uf2
+*.bin
+*.obj
+*.o
+*.map
+pico-sdk/
+pio_usb/
+tools/
+03-ROM-DUMPAR/
+*.log
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini

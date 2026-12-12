@@ -1,0 +1,64 @@
+﻿[10:02:13.766] opened EP0
+[10:02:13.786] device_identify failed: -2
+[10:02:14.269] opened EP0
+[10:02:14.273] device_identify failed: -2
+[10:02:14.834] opened EP0
+[10:02:14.864] device_identify failed: -2
+[10:02:15.415] opened EP0
+[10:02:15.419] device_identify failed: -2
+[10:02:15.985] opened EP0
+[10:02:15.998] device_identify failed: -2
+[10:02:16.564] opened EP0
+[10:02:17.264] device_identify failed: -2
+[10:02:17.273] opened EP0
+[10:02:17.306] device_identify failed: -2
+[10:02:17.698] opened EP0
+[10:02:17.712] device_identify failed: -2
+[10:02:18.276] opened EP0
+[10:02:18.289] device_identify failed: -2
+[10:02:18.855] opened EP0
+[10:02:18.859] device_identify failed: -2
+[10:02:19.427] opened EP0
+[10:02:19.429] device_identify failed: -2
+[10:02:19.994] opened EP0
+[10:02:20.002] device_identify failed: -2
+[10:02:20.571] opened EP0
+[10:02:20.573] device_identify failed: -2
+[10:02:21.145] opened EP0
+[10:02:21.148] device_identify failed: -2
+[10:02:21.711] opened EP0
+[10:02:21.733] device_identify failed: -2
+[10:02:22.294] opened EP0
+[10:02:22.305] device_identify failed: -2
+[10:02:22.864] opened EP0
+[10:02:22.867] device_identify failed: -2
+[10:02:23.437] opened EP0
+[10:02:23.443] device_identify failed: -2
+[10:02:24.010] opened EP0
+[10:02:24.013] device_identify failed: -2
+[10:02:24.584] opened EP0
+[10:02:24.587] device_identify failed: -2
+[10:02:25.157] opened EP0
+[10:02:25.160] device_identify failed: -2
+[10:02:25.729] opened EP0
+[10:02:25.733] device_identify failed: -2
+[10:02:26.306] opened EP0
+[10:02:26.321] device_identify failed: -2
+[10:02:26.875] opened EP0
+[10:02:26.886] device_identify failed: -2
+[10:02:27.445] opened EP0
+[10:02:27.452] device_identify failed: -2
+[10:02:28.027] opened EP0
+[10:02:28.034] device_identify failed: -2
+[10:02:28.595] opened EP0
+[10:02:28.596] device_identify failed: -2
+[10:02:29.164] opened EP0
+[10:02:29.173] device_identify failed: -2
+[10:02:29.741] opened EP0
+[10:02:29.745] device_identify failed: -2
+[10:02:30.313] opened EP0
+[10:02:30.319] device_identify failed: -2
+[10:02:30.886] opened EP0
+[10:02:30.889] device_identify failed: -2
+[10:02:31.458] opened EP0
+[10:02:31.462] device_identify failed: -2
